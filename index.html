@@ -51,7 +51,7 @@
       position: sticky;
       top: 0;
       z-index: 1000;
-      background: rgba(11, 17, 32, 0.96);
+      background: rgba(11, 17, 32, 0.95);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border-subtle);
     }
@@ -82,7 +82,7 @@
       list-style: none;
       display: flex;
       flex-wrap: wrap;
-      gap: 1rem;
+      gap: 1.1rem;
       font-size: 0.9rem;
     }
 
@@ -131,7 +131,7 @@
       background: rgba(56, 189, 248, 0.14);
       color: var(--accent-cyan);
       border: 1px solid rgba(56, 189, 248, 0.35);
-      padding: 0.22rem 0.68rem;
+      padding: 0.2rem 0.65rem;
       border-radius: 999px;
       font-size: 0.78rem;
       font-weight: 600;
@@ -241,7 +241,7 @@
     }
 
     .info-box li {
-      margin-bottom: 0.45rem;
+      margin-bottom: 0.4rem;
     }
 
     .quote-box {
@@ -387,27 +387,12 @@
       line-height: 1.5;
     }
 
-    .visual-diagram {
-      margin-top: 0.9rem;
-      border: 1px solid var(--border-subtle);
-      border-radius: 8px;
-      overflow: hidden;
-      background: #0d1526;
-    }
-
-    .visual-diagram svg {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
     .visual-caption {
       margin-top: 0.5rem;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       font-size: 0.82rem;
       color: var(--text-muted);
       text-align: center;
-      padding-bottom: 0.4rem;
     }
 
     /* Reflection Cards */
@@ -415,38 +400,6 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 1.25rem;
-    }
-
-    /* Supporting Documents */
-    .btn-action {
-      display: inline-block;
-      margin-top: 0.5rem;
-      padding: 0.5rem 0.9rem;
-      background: rgba(56, 189, 248, 0.14);
-      border: 1px solid rgba(56, 189, 248, 0.4);
-      border-radius: 8px;
-      color: var(--accent-cyan);
-      font-size: 0.88rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    .btn-action:hover {
-      background: rgba(56, 189, 248, 0.25);
-      text-decoration: none;
-    }
-
-    .resume-preview {
-      margin-top: 1.5rem;
-      background: var(--bg-secondary);
-      border: 1px solid var(--border-subtle);
-      border-radius: 12px;
-      padding: 1.75rem;
-    }
-
-    .resume-preview h3 {
-      color: var(--accent-cyan);
-      margin-bottom: 0.75rem;
     }
 
     /* Contact & Footer */
@@ -522,7 +475,7 @@
       <div class="hero-grid">
         <div class="profile-card">
           <div class="profile-photo-wrap">
-            <img src="profile-photo.jpg" alt="Professional portrait of Lorenzo Mykel Lee Jr" onerror="this.style.display='none'; document.getElementById('avatar-initials').style.display='block';" />
+            <img src="profile-photo.jpg" alt="Professional headshot of Lorenzo Mykel Lee Jr" onerror="this.style.display='none'; document.getElementById('avatar-initials').style.display='block';" />
             <span id="avatar-initials" class="avatar-fallback" style="display:none;">LL</span>
           </div>
           <span class="badge">Sophomore • AAS Candidate</span>
@@ -537,7 +490,7 @@
             Hello, I am <strong>Lorenzo Mykel Lee Jr</strong>, a Sophomore pursuing an Associate of Applied Science (AAS) in Computer Science with a specialization in Cybersecurity at <strong>Houston Community College (HCC)</strong>. My motivation to enter cybersecurity is deeply personal. After watching family members fall victim to online scams and account compromises, I committed myself to learning how digital threats operate and how defenders stop them.
           </p>
           <p>
-            Through hands on lab environments in Security Operations (SOC), digital forensics, and Cisco network security, I combine technical troubleshooting with calm, methodical communication sharpened over years in healthcare and logistics. My career goal is to secure an entry level position as a <strong>SOC Tier 1 Analyst or Junior Information Security Analyst</strong> in the Greater Houston area, protecting organizational networks and everyday users from evolving cyber threats.
+            Through hands on lab environments in Security Operations (SOC), digital forensics, and Cisco network security, I combine technical troubleshooting with calm, methodical communication sharpened over years in healthcare and logistics. My goal is to launch my career as a <strong>SOC Tier 1 Analyst or Junior Cybersecurity Operations Specialist</strong> in the Greater Houston area, protecting organizational networks and everyday users from evolving threats.
           </p>
 
           <div class="info-grid">
@@ -547,7 +500,7 @@
                 <li><strong>College:</strong> Houston Community College (AAS Computer Science, Cybersecurity Specialization)</li>
                 <li><strong>Class Rank:</strong> Sophomore (Expected Graduation: Spring 2027)</li>
                 <li><strong>Organizations:</strong> National Honor Society (Fall 2021 to Present), Men's Ministry AV and Community Service Team at One Way Baptist Church (2018 to Present), AVID College Preparatory Alumni</li>
-                <li><strong>Competitions &amp; Challenges:</strong> Cyber Command Capture the Flag (CTF) Challenges, XP Cyber Challenge Labs, NCL Cyberskyline defensive skill drills, and the Cybersecurity Crisis Decision Room Simulation</li>
+                <li><strong>Competitions &amp; Challenges:</strong> Cyber Command Capture the Flag (CTF) Challenges (SMB enumeration, socket exploitation, hash cracking, packet analysis), Capstone Cybersecurity Crisis Decision Room Simulation, and NCL Cyberskyline defensive skill drills</li>
               </ul>
             </div>
 
@@ -578,7 +531,7 @@
       <!-- 4. WORD CLOUD REQUIREMENT -->
       <div class="wordcloud-wrapper">
         <h3>Core Cybersecurity &amp; Personal Values Word Cloud</h3>
-        <p>Created via WordClouds.com featuring 30 meaningful words defining my technical focus, work ethic, and defensive mindset.</p>
+        <p>Created featuring 30 terms defining my technical focus, work ethic, and defensive mindset.</p>
         <div class="wordcloud-display">
           <img src="wordcloud.jpg" alt="Word cloud of 30 meaningful cybersecurity and personal growth terms" onerror="this.style.display='none'; document.getElementById('svg-wordcloud').style.display='block';" />
           <svg id="svg-wordcloud" style="display:none;" viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Word cloud of 30 cybersecurity terms">
@@ -617,7 +570,7 @@
           </svg>
         </div>
         <p style="margin-top: 0.75rem; font-size: 0.85rem;">
-          <em>30 Featured Words: Cybersecurity, Splunk, Wireshark, Sysmon, Forensics, Autopsy, Cisco, Firewalls, Linux, Resilience, Integrity, Analysis, Defense, Incident Response, Threat Hunting, Packet Capture, VLANs, VPN, Encryption, Hardening, Investigation, Teamwork, Accountability, Adaptability, Documentation, Curiosity, Protection, Houston, Security+, Growth.</em>
+          <em>30 Featured Terms: Cybersecurity, Splunk, Wireshark, Sysmon, Forensics, Autopsy, Cisco, Firewalls, Linux, Resilience, Integrity, Analysis, Defense, Incident Response, Threat Hunting, Packet Capture, VLANs, VPN, Encryption, Hardening, Investigation, Teamwork, Accountability, Adaptability, Documentation, Curiosity, Protection, Houston, Security+, Growth.</em>
         </p>
       </div>
     </section>
@@ -639,7 +592,7 @@
           </div>
           <div>
             <p style="font-size: 0.92rem; border-top: 1px solid var(--border-subtle); padding-top: 0.75rem;">
-              <strong>Workforce Readiness:</strong> My degree coursework bridges foundational IT infrastructure with practical defensive operations, training me to inspect packet captures, correlate endpoint telemetry, harden operating systems, and document findings to evidentiary standards.
+              <strong>Workforce Readiness:</strong> My degree coursework bridges foundational IT infrastructure with practical defensive operations, training me to read packet captures, correlate endpoint telemetry, harden operating systems, and document findings to evidentiary standards.
             </p>
           </div>
         </div>
@@ -670,10 +623,10 @@
           <div>
             <h3>Technical Tools &amp; Platforms</h3>
             <ul>
-              <li><strong>SIEM and Endpoint Telemetry:</strong> Splunk Enterprise (SPL queries and custom <code>inputs.conf</code>), Sysmon (SwiftOnSecurity XML config), and Windows Event Viewer (applied in Capstone Projects 1 and 2).</li>
-              <li><strong>Network and Packet Analysis:</strong> Wireshark (TCP stream reconstruction, SYN scan filtering, and HTTP brute force analysis), Cisco Packet Tracer, and Local SPAN port mirroring (applied in Capstone Projects 3 and 4).</li>
-              <li><strong>Vulnerability and Hardening:</strong> Tenable Nessus Essentials (CVSS triage) and Windows Security (PUA blocking, Tamper Protection, Defender Firewall, and service hardening in Capstone Projects 5 and 6).</li>
-              <li><strong>Digital Forensics Suite:</strong> AccessData FTK Imager, Autopsy, Andriller CE, Aid4Mail Investigator, Eric Zimmerman's <code>MFTECmd.exe</code>, and <code>TimelineExplorer.exe</code> (applied in Forensics Modules 11 through 15).</li>
+              <li><strong>SIEM and Endpoint Telemetry:</strong> Splunk Enterprise (SPL queries and custom <code>inputs.conf</code>), Sysmon (SwiftOnSecurity XML config), and Windows Event Viewer.</li>
+              <li><strong>Network and Packet Analysis:</strong> Wireshark (TCP stream reconstruction, SYN scan filtering, and HTTP brute force analysis), Cisco Packet Tracer, and Local SPAN port mirroring.</li>
+              <li><strong>Vulnerability and Hardening:</strong> Tenable Nessus Essentials (CVSS triage) and Windows Security (PUA blocking, Tamper Protection, Defender Firewall, and service hardening).</li>
+              <li><strong>Digital Forensics Suite:</strong> AccessData FTK Imager, Autopsy, Andriller CE, Aid4Mail Investigator, Eric Zimmerman's <code>MFTECmd.exe</code>, and <code>TimelineExplorer.exe</code>.</li>
               <li><strong>Operating Systems and Scripting:</strong> Linux CLI, Windows 10 and 11, Windows Server, PowerShell, C++, and Python fundamentals.</li>
             </ul>
           </div>
@@ -709,137 +662,185 @@
     <section id="projects">
       <div class="section-header">
         <h2>Projects &amp; Hands-On Lab Experience</h2>
-        <p>CyberOps course projects, NDG guided labs, XP Cyber challenges, and NCL Cyberskyline defensive exercises.</p>
+        <p>Coursework capstones, Cisco Packet Tracer and NetAcad guided labs, forensic investigations, and cyber challenges.</p>
       </div>
 
       <div class="grid-2">
 
-        <!-- CyberOps Project 1 & 2 -->
+        <!-- Project 1 -->
         <article class="card">
           <div>
-            <span class="badge">CyberOps Projects 1 &amp; 2</span>
-            <h3 style="margin-top: 0.55rem;">Mini SOC Deployment &amp; Endpoint Threat Hunting (Sysmon + Splunk)</h3>
-            <p><strong>Description:</strong> Built a local Security Operations Center on a Windows workstation by deploying Microsoft Sysmon with custom rules and ingesting real time telemetry into Splunk Enterprise to hunt credential attacks, suspicious PowerShell usage, and anomalous processes.</p>
+            <span class="badge">CyberOps / Capstone Project 1</span>
+            <h3 style="margin-top: 0.55rem;">Build Your Mini SOC (Sysmon and Splunk SIEM)</h3>
+            <p><strong>Description:</strong> Deployed a host based Security Operations Center on a Windows workstation by installing Microsoft Sysmon with a custom rule configuration and forwarding live operational logs into a local Splunk Enterprise SIEM.</p>
             <ul>
-              <li><strong>Tools Used:</strong> Microsoft Sysmon (<code>Sysmon64.exe</code>), SwiftOnSecurity <code>sysmon.xml</code>, Splunk Enterprise (SPL and <code>inputs.conf</code>), PowerShell, and Windows Event Viewer.</li>
-              <li><strong>What I Learned:</strong> Configured backend log forwarding, isolated <code>whoami</code> command line execution in Splunk, hunted failed authentication events (<code>EventCode=4625</code>), and audited process paths (<code>EventID=1</code>) to distinguish legitimate binaries from living off the land threats.</li>
+              <li><strong>Tools Used:</strong> Microsoft Sysmon (<code>Sysmon64.exe</code>), SwiftOnSecurity <code>sysmon.xml</code>, Splunk Enterprise, PowerShell, and Windows Event Viewer.</li>
+              <li><strong>What I Learned:</strong> Configured backend log ingestion via <code>inputs.conf</code>, resolved OneDrive pathing and Windows hidden file extension issues, and verified end to end telemetry by executing <code>whoami</code> in PowerShell and isolating the exact command line event in Splunk.</li>
             </ul>
           </div>
           <div>
             <div class="tag-row">
-              <span class="tech-tag">CyberOps</span>
-              <span class="tech-tag">Splunk SIEM</span>
+              <span class="tech-tag">Splunk</span>
               <span class="tech-tag">Sysmon</span>
-              <span class="tech-tag">Threat Hunting</span>
+              <span class="tech-tag">inputs.conf</span>
+              <span class="tech-tag">SIEM</span>
             </div>
-            <div class="visual-diagram">
-              <svg viewBox="0 0 520 135" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sysmon to Splunk SIEM Pipeline Diagram">
-                <rect width="520" height="135" fill="#0d1526"/>
-                <rect x="16" y="34" width="135" height="66" rx="8" fill="#162033" stroke="#38bdf8" stroke-width="1.5"/>
-                <text x="83" y="62" text-anchor="middle" fill="#f1f5f9" font-family="monospace" font-size="11" font-weight="700">Windows Endpoint</text>
-                <text x="83" y="80" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">PowerShell / Auth</text>
-                <line x1="151" y1="67" x2="188" y2="67" stroke="#10b981" stroke-width="2"/>
-                <rect x="190" y="34" width="135" height="66" rx="8" fill="#162033" stroke="#10b981" stroke-width="1.5"/>
-                <text x="257" y="62" text-anchor="middle" fill="#10b981" font-family="monospace" font-size="11" font-weight="700">Sysmon64.exe</text>
-                <text x="257" y="80" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">EventID 1 &amp; 4625</text>
-                <line x1="325" y1="67" x2="362" y2="67" stroke="#38bdf8" stroke-width="2"/>
-                <rect x="364" y="34" width="140" height="66" rx="8" fill="#162033" stroke="#38bdf8" stroke-width="1.5"/>
-                <text x="434" y="62" text-anchor="middle" fill="#38bdf8" font-family="monospace" font-size="11" font-weight="700">Splunk SIEM</text>
-                <text x="434" y="80" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">SPL Alert Triage</text>
-              </svg>
-              <div class="visual-caption">Architecture Diagram: Host telemetry collection from Windows Sysmon into Splunk SIEM</div>
+            <div class="visual-box">
+              SPL Query: source="WinEventLog:Microsoft-Windows-Sysmon/Operational" whoami<br />
+              Result: EventID=1 | Image: C:\Windows\System32\whoami.exe | ParentImage: powershell.exe
+              <div class="visual-caption">Lab Telemetry Output: Splunk SIEM capturing Sysmon Event ID 1 command line execution</div>
             </div>
           </div>
         </article>
 
-        <!-- CyberOps Projects 3, 4, 5 & 6 -->
+        <!-- Project 2 -->
         <article class="card">
           <div>
-            <span class="badge">CyberOps Projects 3, 4, 5 &amp; 6</span>
-            <h3 style="margin-top: 0.55rem;">Wireshark PCAP Forensics, Nessus Vulnerability Triage &amp; System Hardening</h3>
-            <p><strong>Description:</strong> Analyzed live network captures and offline attack PCAPs to reconstruct a TCP SYN port scan, followed by a Nessus vulnerability scan and proactive Windows endpoint hardening.</p>
+            <span class="badge">CyberOps / Capstone Project 2</span>
+            <h3 style="margin-top: 0.55rem;">Endpoint Threat Hunting with Splunk</h3>
+            <p><strong>Description:</strong> Simulated realistic endpoint activity and conducted structured hypothesis driven threat hunts across Windows Security and Sysmon logs to detect credential attacks, suspicious scripting, and anomalous binaries.</p>
             <ul>
-              <li><strong>Tools Used:</strong> Wireshark, Npcap, Tenable Nessus Essentials, Windows Security Center, <code>services.msc</code>, and Windows Defender Firewall.</li>
-              <li><strong>What I Learned:</strong> Isolated reconnaissance SYN probes from attacker IP <code>192.168.56.10</code> targeting <code>192.168.56.20</code>; interpreted Nessus CVSS v3.0 Plugin 51192 (Self Signed SSL Certificate, CVSS 6.5); and hardened Windows by enabling PUA blocking, Tamper Protection, SmartScreen, and automatic screen lock policies.</li>
+              <li><strong>Tools Used:</strong> Splunk Enterprise (SPL), Windows Security Logs, Sysmon Operational Logs, and PowerShell.</li>
+              <li><strong>What I Learned:</strong> Hunted failed authentication events (<code>EventCode=4625</code>), audited PowerShell execution logs (<code>index=main PowerShell.exe</code>), and validated process execution paths (<code>EventID=1</code>) to distinguish legitimate Splunk and OS processes from living off the land threats.</li>
+            </ul>
+          </div>
+          <div>
+            <div class="tag-row">
+              <span class="tech-tag">Threat Hunting</span>
+              <span class="tech-tag">EventCode 4625</span>
+              <span class="tech-tag">PowerShell</span>
+              <span class="tech-tag">SPL</span>
+            </div>
+            <div class="visual-box">
+              Hunt 1: EventCode=4625 (Failed Lock Screen Login Isolated)<br />
+              Hunt 2: index=main PowerShell.exe (30 Command Line Events Audited)<br />
+              Hunt 3: EventID=1 (Verified Binary Paths in Program Files)
+              <div class="visual-caption">Lab Telemetry Output: Structured SPL threat hunting queries across Windows logs</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 & 4 -->
+        <article class="card">
+          <div>
+            <span class="badge">CyberOps / Capstone Projects 3 and 4</span>
+            <h3 style="margin-top: 0.55rem;">Wireshark Live Traffic and Attack PCAP Analysis</h3>
+            <p><strong>Description:</strong> Captured live host network traffic to establish a baseline of encrypted (TLS) versus unencrypted (HTTP) protocols, then investigated offline attack PCAP captures to reconstruct a reconnaissance port scan and HTTP brute force attempt.</p>
+            <ul>
+              <li><strong>Tools Used:</strong> Wireshark, Npcap, TCP and IP display filters (<code>tcp</code>, <code>tls</code>, <code>ip.src == 192.168.56.10</code>), and TCP Stream Reassembly.</li>
+              <li><strong>What I Learned:</strong> Identified a TCP SYN port scan from attacker IP <code>192.168.56.10</code> targeting <code>192.168.56.20</code> by recognizing rapid multi port SYN patterns with empty payloads, proving why packet level pattern analysis is essential in incident response.</li>
             </ul>
           </div>
           <div>
             <div class="tag-row">
               <span class="tech-tag">Wireshark</span>
               <span class="tech-tag">PCAP Analysis</span>
+              <span class="tech-tag">SYN Scan</span>
+              <span class="tech-tag">TLS</span>
+            </div>
+            <div class="visual-box">
+              Filter: tcp and ip.src == 192.168.56.10<br />
+              Finding: Rapid sequential TCP [SYN] probes to 192.168.56.20 across multiple ports with 0 byte payload
+              <div class="visual-caption">Packet Analysis Summary: Isolating reconnaissance port scan behavior in Wireshark</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5 & 6 -->
+        <article class="card">
+          <div>
+            <span class="badge">CyberOps / Capstone Projects 5 and 6</span>
+            <h3 style="margin-top: 0.55rem;">Nessus Vulnerability Scanning and Windows System Hardening</h3>
+            <p><strong>Description:</strong> Executed a local vulnerability assessment with Nessus Essentials to evaluate system risk, followed by proactive Windows endpoint hardening to shrink the local attack surface.</p>
+            <ul>
+              <li><strong>Tools Used:</strong> Tenable Nessus Essentials, Windows Security Center, Windows Services MMC (<code>services.msc</code>), and Windows Defender Firewall.</li>
+              <li><strong>What I Learned:</strong> Interpreted CVSS v3.0 severity ratings by translating Plugin 51192 (Self Signed SSL Certificate, CVSS 6.5 on port 8089) into plain language remediation, and hardened Windows by enabling PUA blocking, SmartScreen, Tamper Protection, automatic screen locks, and disabling unused services.</li>
+            </ul>
+          </div>
+          <div>
+            <div class="tag-row">
               <span class="tech-tag">Nessus Essentials</span>
-              <span class="tech-tag">System Hardening</span>
+              <span class="tech-tag">CVSS Triage</span>
+              <span class="tech-tag">Endpoint Hardening</span>
+              <span class="tech-tag">Tamper Protection</span>
             </div>
             <div class="visual-box">
-              Wireshark Filter: tcp and ip.src == 192.168.56.10 (Multi Port SYN Scan)<br />
-              Nessus Target: 127.0.0.1 | Critical: 0 | High: 0 | Medium: 4 (CVSS 6.5)<br />
-              Hardening Controls: PUA Blocking ON | Tamper Protection ON | Firewall ON
-              <div class="visual-caption">Lab Verification Output: Packet capture triage, CVSS risk scoring, and applied controls</div>
+              Target: 127.0.0.1 | Critical: 0 | High: 0 | Medium: 4 (Plugin 51192 CVSS 6.5)<br />
+              Hardening: PUA Blocking ON | Tamper Protection ON | Firewall Private and Public ON
+              <div class="visual-caption">Vulnerability and Hardening Summary: Risk baseline and applied Windows controls</div>
             </div>
           </div>
         </article>
 
-        <!-- NDG Guided Labs -->
+        <!-- NDG / Cisco Guided Labs -->
         <article class="card">
           <div>
-            <span class="badge badge-green">NDG Guided Labs &amp; Cisco NetAcad</span>
-            <h3 style="margin-top: 0.55rem;">NDG Network Security, Zone Based Firewalls, IPsec VPN &amp; Forensics Labs</h3>
-            <p><strong>Description:</strong> Completed hands on NDG and Cisco Networking Academy guided lab modules covering enterprise firewall policy design, encrypted WAN tunneling, AAA authentication, Layer 2 switch hardening, and digital forensics.</p>
+            <span class="badge badge-green">NDG / Cisco NetAcad Guided Labs</span>
+            <h3 style="margin-top: 0.55rem;">Enterprise Firewalling, Site to Site IPsec VPN, and Layer 2 Security</h3>
+            <p><strong>Description:</strong> Completed a sequence of Cisco IOS and ASA network security labs covering perimeter policy enforcement, encrypted WAN tunneling, centralized authentication, and switch hardening.</p>
             <ul>
-              <li><strong>Tools and Platforms Used:</strong> NDG NetLab+ virtual topologies, Cisco Packet Tracer, Cisco IOS and ASA CLI, FTK Imager, Autopsy, Andriller CE, and Aid4Mail Investigator.</li>
-              <li><strong>What I Learned:</strong> Configured Zone Based Policy Firewalls (Labs 10.3.11 and 10.3.12), Site to Site IPsec VPN tunnels (Lab 19.5.6), TACACS+ and RADIUS AAA servers (Lab 7.4.9), Local SPAN port mirroring (Lab 11.4.6), Layer 2 Port Security and STP Root/BPDU Guard (Labs 14.3.11, 14.9.10, and 14.9.11), plus cloud and mobile forensic artifact extraction.</li>
+              <li><strong>Labs Completed:</strong> <em>10.3.11 and 10.3.12 Configure Zone Based Policy Firewalls (ZPF)</em>, <em>19.5.6 Configure a Site to Site IPsec VPN</em>, <em>7.4.9 Server Based AAA with TACACS+ and RADIUS</em>, <em>11.4.6 Local SPAN Port Mirroring</em>, and <em>14.3.11, 14.9.10, and 14.9.11 Layer 2 Port, STP, and VLAN Security</em>.</li>
+              <li><strong>What I Learned:</strong> Built security zones, class maps, and inspect policy maps on Cisco 4221 routers; established encrypted IPsec tunnels across untrusted transit networks; and locked down switch access ports with sticky MAC port security, PortFast, BPDU Guard, Root Guard, and Management VLAN ACLs.</li>
             </ul>
           </div>
           <div>
             <div class="tag-row">
-              <span class="tech-tag">NDG Guided Labs</span>
-              <span class="tech-tag">ZPF &amp; ASA</span>
+              <span class="tech-tag">Cisco IOS / ASA</span>
+              <span class="tech-tag">ZPF Firewall</span>
               <span class="tech-tag">IPsec VPN</span>
-              <span class="tech-tag">FTK &amp; Autopsy</span>
+              <span class="tech-tag">TACACS+ / RADIUS</span>
+              <span class="tech-tag">SPAN</span>
             </div>
-            <div class="visual-diagram">
-              <svg viewBox="0 0 520 135" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Site to Site IPsec VPN and Zone Based Firewall Topology">
-                <rect width="520" height="135" fill="#0d1526"/>
-                <rect x="16" y="34" width="135" height="66" rx="8" fill="#162033" stroke="#10b981" stroke-width="1.5"/>
-                <text x="83" y="62" text-anchor="middle" fill="#10b981" font-family="monospace" font-size="11" font-weight="700">R1 Internal LAN</text>
-                <text x="83" y="80" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">192.168.1.0/24</text>
-                <line x1="151" y1="67" x2="188" y2="67" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 3"/>
-                <rect x="190" y="34" width="135" height="66" rx="8" fill="#162033" stroke="#38bdf8" stroke-width="1.5"/>
-                <text x="257" y="62" text-anchor="middle" fill="#38bdf8" font-family="monospace" font-size="11" font-weight="700">IPsec VPN Tunnel</text>
-                <text x="257" y="80" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">AES + SHA Transit</text>
-                <line x1="325" y1="67" x2="362" y2="67" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 3"/>
-                <rect x="364" y="34" width="140" height="66" rx="8" fill="#162033" stroke="#10b981" stroke-width="1.5"/>
-                <text x="434" y="62" text-anchor="middle" fill="#10b981" font-family="monospace" font-size="11" font-weight="700">R3 ZPF Gateway</text>
-                <text x="434" y="80" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">IN-2-OUT Inspect</text>
-              </svg>
-              <div class="visual-caption">Network Topology Diagram: Encrypted IPsec tunnel and Zone Based Policy Firewall inspection</div>
+            <div class="visual-box">
+              CLI Verification: zone-pair security IN-2-OUT-ZPAIR | crypto map VPN-MAP | switchport port-security mac-address sticky | spanning-tree bpduguard enable
+              <div class="visual-caption">Cisco IOS Configuration Summary: Defense in depth across Layer 2 and Layer 3</div>
             </div>
           </div>
         </article>
 
-        <!-- XP Cyber Challenges & NCL Cyberskyline -->
+        <!-- Digital Forensics Suite -->
         <article class="card">
           <div>
-            <span class="badge">XP Cyber Challenges &amp; NCL Cyberskyline</span>
-            <h3 style="margin-top: 0.55rem;">XP Cyber Challenges, Cyber Command CTF &amp; NCL Cyberskyline Exercises</h3>
-            <p><strong>Description:</strong> Completed interactive XP Cyber security modules, Cyber Command Capture the Flag (CTF) challenges, NCL Cyberskyline defensive practice tracks, and the Cybersecurity Crisis Decision Room simulation.</p>
+            <span class="badge badge-green">Digital Forensics Guided Investigations</span>
+            <h3 style="margin-top: 0.55rem;">Cloud, Mobile, Email eDiscovery, and Forensic Peer Review</h3>
+            <p><strong>Description:</strong> Executed multi platform digital forensics investigations across Modules 11 through 15, recovering cloud sync logs, mobile SQLite databases, and corporate PST email archives while auditing forensic case reports.</p>
             <ul>
-              <li><strong>Tools and Platforms Used:</strong> XP Cyber Challenge labs, NCL Cyberskyline practice gym, Linux terminal utilities (<code>smbclient</code>, <code>smbcacls</code>, <code>grep</code>, <code>strings</code>), hash analysis tools, and web inspection tools.</li>
-              <li><strong>What I Learned:</strong> Practiced SMB share enumeration, password hash auditing, log parsing, cryptography verification, and network traffic analysis under timed challenge conditions. In the Crisis Decision Room simulation, I served as Incident Response and Risk Analyst, reversing a premature decision to reconnect an infected file server after detecting domain controller compromise.</li>
+              <li><strong>Tools Used:</strong> FTK Imager, Autopsy, Andriller CE, Aid4Mail Investigator, Wayback Machine, <code>MFTECmd.exe</code>, and Microsoft Excel.</li>
+              <li><strong>What I Learned:</strong> Extracted Dropbox and Google Drive <code>sync_log.log</code> attribution artifacts; carved deleted media and parsed 74 Android <code>calendar.db</code> entries; converted Outlook PST archives into searchable CSV datasets for eDiscovery; and performed formal peer review audits verifying NTFS <code>$UsnJrnl</code> timelines and hash integrity.</li>
             </ul>
           </div>
           <div>
             <div class="tag-row">
-              <span class="tech-tag">XP Cyber</span>
-              <span class="tech-tag">NCL Cyberskyline</span>
-              <span class="tech-tag">CTF Challenges</span>
-              <span class="tech-tag">Crisis Simulation</span>
+              <span class="tech-tag">FTK Imager</span>
+              <span class="tech-tag">Autopsy</span>
+              <span class="tech-tag">Andriller CE</span>
+              <span class="tech-tag">Aid4Mail</span>
+              <span class="tech-tag">eDiscovery</span>
             </div>
             <div class="visual-box">
-              XP Cyber &amp; NCL Domains: Log Analysis | Network Traffic | Cryptography | Enumeration<br />
-              Crisis Role: Incident Response &amp; Risk Analyst (Containment over Premature Reconnection)
-              <div class="visual-caption">Challenge Summary: Hands on defensive problem solving and incident containment</div>
+              Artifacts Recovered: Google Drive sync_log.log | Android calendar.db (74 Entries) | Outlook PST to CSV Export | NTFS $UsnJrnl Timeline Audit
+              <div class="visual-caption">Forensic Case Summary: Cross platform artifact recovery and evidentiary verification</div>
             </div>
+          </div>
+        </article>
+
+        <!-- XP Cyber Challenges & NCL / CTF -->
+        <article class="card" style="grid-column: 1 / -1;">
+          <div>
+            <span class="badge">XP Cyber Challenges &amp; Competitive Simulations</span>
+            <h3 style="margin-top: 0.55rem;">Cyber Command CTF Challenges, Crisis Decision Room, and NCL Readiness</h3>
+            <p><strong>Description:</strong> Applied offensive and defensive problem solving in timed Capture the Flag (CTF) environments, NCL and Cyberskyline aligned challenge tracks, and a team based incident response crisis simulation.</p>
+            <ul>
+              <li><strong>Platforms and Exercises:</strong> Cyber Command CTF environment (Linux CLI, <code>smbclient</code>, <code>smbcacls</code>, Unix socket inspection, web cookie analysis, and hash cracking), <em>Cybersecurity Crisis Decision Room Simulation</em>, and NCL Cyberskyline defensive skill domains (log analysis, network traffic analysis, cryptography and hashing, and enumeration).</li>
+              <li><strong>What I Learned:</strong> In the Crisis Decision Room simulation, I served as Incident Response, Business Continuity, and Risk Analyst, advocating to reverse an initial decision to reconnect an infected file server after discovering lateral movement into the domain controller, proving that containment must outweigh short term operational pressure.</li>
+            </ul>
+          </div>
+          <div class="tag-row">
+            <span class="tech-tag">CTF Challenges</span>
+            <span class="tech-tag">NCL / Cyberskyline</span>
+            <span class="tech-tag">Incident Response</span>
+            <span class="tech-tag">SMB Enumeration</span>
+            <span class="tech-tag">Crisis Simulation</span>
           </div>
         </article>
 
@@ -857,7 +858,7 @@
         <div class="card">
           <h3>1. Skills Gained Throughout the Course</h3>
           <p>
-            I transitioned from understanding security concepts in theory to operating defensive tools end to end. Configuring Sysmon and Splunk taught me how endpoint actions generate structured telemetry; Wireshark showed me how to spot reconnaissance and brute force patterns at the packet level; and NDG Cisco firewall and VPN labs reinforced how layered network segmentation stops lateral movement before it reaches critical servers.
+            I transitioned from understanding security concepts in theory to operating defensive tools end to end. Configuring Sysmon and Splunk taught me how endpoint actions generate structured telemetry; Wireshark showed me how to spot reconnaissance and brute force patterns at the packet level; and Cisco firewall and VPN labs reinforced how layered network segmentation stops lateral movement before it reaches critical servers.
           </p>
         </div>
 
@@ -878,7 +879,7 @@
         <div class="card">
           <h3>4. Areas I Am Continuing to Improve</h3>
           <p>
-            I am actively deepening my proficiency in Linux command line administration, Python and PowerShell scripting for log automation, and advanced packet and malware triage. My immediate next milestones are passing the <strong>CompTIA Security+</strong> exam, advancing toward <strong>Cisco CCNA</strong>, and competing in upcoming <strong>National Cyber League (NCL)</strong> seasons on Cyberskyline to benchmark my speed and accuracy under live competition clocks.
+            I am actively deepening my proficiency in Linux command line administration, Python and PowerShell scripting for log automation, and advanced packet and malware triage. My immediate next milestones are passing the <strong>CompTIA Security+</strong> exam, advancing toward <strong>Cisco CCNA</strong>, and competing in upcoming <strong>National Cyber League (NCL)</strong> seasons to benchmark my speed and accuracy under live competition clocks.
           </p>
         </div>
       </div>
@@ -888,48 +889,33 @@
     <section id="documents">
       <div class="section-header">
         <h2>Supporting Documents</h2>
-        <p>Career credentials, forensic investigation reports, and academic project documentation.</p>
+        <p>Career credentials, forensic investigation reports, and academic deliverables.</p>
       </div>
 
       <div class="grid-3">
         <div class="card">
           <div>
             <h3>Cybersecurity Résumé</h3>
-            <p>Full professional résumé detailing my AAS Computer Science (Cybersecurity) degree at Houston Community College, technical lab proficiencies, healthcare and logistics experience, and community leadership.</p>
+            <p>Full professional résumé detailing my AAS Computer Science (Cybersecurity) track at HCC, technical lab proficiencies, healthcare and logistics experience, and community leadership.</p>
           </div>
-          <div>
-            <a href="#resume-sheet" class="btn-action">View Full Résumé Below &darr;</a>
-          </div>
+          <a href="#contact">Available Upon Request or via LinkedIn / Email &rarr;</a>
         </div>
 
         <div class="card">
           <div>
-            <h3>Cloud &amp; Mobile Forensics Investigation Reports</h3>
-            <p>Formal forensic examination reports (Modules 11 and 12) documenting FTK Imager cloud sync artifact recovery (Dropbox and Google Drive) and Autopsy and Andriller CE mobile database analysis.</p>
+            <h3>Cloud &amp; Mobile Forensics Reports</h3>
+            <p>Formal forensic investigation reports (Modules 11 and 12) documenting FTK Imager cloud sync artifact recovery and Autopsy and Andriller CE mobile database analysis.</p>
           </div>
-          <div>
-            <a href="#projects" class="btn-action">View Forensics Case Summary &uarr;</a>
-          </div>
+          <a href="#projects">Summarized in Projects &amp; Labs Above &rarr;</a>
         </div>
 
         <div class="card">
           <div>
             <h3>Mini SOC &amp; Threat Hunting Portfolio Pack</h3>
-            <p>Complete lab documentation with SPL queries, packet filter summaries, and reflection analyses from CyberOps Projects 1 through 6 (Sysmon, Splunk, Wireshark, Nessus, and Hardening).</p>
+            <p>Complete lab documentation with SPL queries, packet filter summaries, and reflection analyses from Capstone Projects 1 through 6 (Sysmon, Splunk, Wireshark, Nessus, and Hardening).</p>
           </div>
-          <div>
-            <a href="https://github.com/Mykellee50/mykellee50" target="_blank" rel="noopener" class="btn-action">Open GitHub Repository &rarr;</a>
-          </div>
+          <a href="https://github.com/Mykellee50/mykellee50" target="_blank" rel="noopener">View Portfolio Repository on GitHub &rarr;</a>
         </div>
-      </div>
-
-      <!-- Embedded Printable Resume Document -->
-      <div id="resume-sheet" class="resume-preview">
-        <h3>Résumé Summary: Lorenzo Mykel Lee Jr</h3>
-        <p><strong>Location:</strong> Houston, Texas • <strong>Email:</strong> Mykellee3000@gmail.com • <strong>Phone:</strong> 512-800-4042</p>
-        <p><strong>Education:</strong> Associate of Applied Science (AAS) in Computer Science, Cybersecurity Specialization at Houston Community College (Expected Spring 2027); Core Science Coursework at Texas Southern University and Sam Houston State University; National Honor Society Member.</p>
-        <p><strong>Technical Proficiencies:</strong> Splunk Enterprise (SPL), Microsoft Sysmon, Wireshark, Tenable Nessus Essentials, Cisco IOS and ASA Firewalls (ZPF, IPsec VPN, AAA, Layer 2 Security), FTK Imager, Autopsy, Andriller CE, Aid4Mail Investigator, Linux CLI, Windows Server, PowerShell, and C++.</p>
-        <p style="margin-bottom: 0;"><strong>Experience:</strong> Pharmacy Technician at Walgreens Pharmacy (Houston and Austin, TX), Warehouse Associate at UPS, and Community AV and Livestream Lead at One Way Baptist Church.</p>
       </div>
     </section>
 
@@ -959,9 +945,9 @@
 
         <div class="card">
           <div>
-            <span class="badge badge-green">Completed Coursework &amp; Labs</span>
-            <h3 style="margin-top: 0.55rem;">Cisco Networking Academy, NDG &amp; XP Cyber Training</h3>
-            <p>Completed structured hands on training in Cisco Network Security (ZPF, ASA, IPsec VPN, AAA, and Layer 2 Security), Splunk and Sysmon SOC operations, XP Cyber challenges, and Digital Forensics.</p>
+            <span class="badge badge-green">Completed Coursework Labs</span>
+            <h3 style="margin-top: 0.55rem;">Cisco Networking Academy &amp; Cengage Cyber Labs</h3>
+            <p>Completed structured hands on training in Cisco Network Security (ZPF, ASA, IPsec VPN, AAA, and Layer 2 Security), Splunk and Sysmon SOC operations, and Digital Forensics.</p>
           </div>
         </div>
       </div>
@@ -978,10 +964,10 @@
         <div class="card">
           <div>
             <h3>Home Workstation Mini SOC &amp; Threat Hunting Lab</h3>
-            <p><strong>What I Worked On:</strong> Expanded my classroom Sysmon and Splunk installation on my personal Windows workstation into a persistent local monitoring environment to practice writing SPL queries and analyzing daily process and network telemetry.</p>
+            <p><strong>What I Built:</strong> Expanded my classroom Sysmon and Splunk installation on my personal Windows workstation into a persistent local monitoring environment to practice writing SPL queries and analyzing daily process and network telemetry.</p>
             <ul>
               <li><strong>Why I Chose It:</strong> Real SOC analysts spend every shift triaging noisy endpoint logs; practicing on live daily system data builds muscle memory for spotting abnormal parent and child processes.</li>
-              <li><strong>What I Learned &amp; Goal Alignment:</strong> Learned how to filter baseline Windows background noise and isolate command line anomalies, directly preparing me for SOC Tier 1 alert triage and incident escalation workflows.</li>
+              <li><strong>Career Alignment:</strong> Directly prepares me for SOC Tier 1 alert triage and incident escalation workflows.</li>
             </ul>
           </div>
         </div>
@@ -989,10 +975,10 @@
         <div class="card">
           <div>
             <h3>Live Streaming Audio, Video &amp; Network Production Engineering</h3>
-            <p><strong>What I Worked On:</strong> Designed and operated multi channel audio and video live streaming pipelines using OBS, capture hardware, and local network routing for community broadcasts and technical walkthroughs.</p>
+            <p><strong>What I Built:</strong> Designed and operated multi channel audio and video live streaming pipelines using OBS, capture hardware, and local network routing for community broadcasts and technical walkthroughs.</p>
             <ul>
               <li><strong>Why I Chose It:</strong> Troubleshooting real time encoding, bandwidth bottlenecks, and hardware and software interfaces requires disciplined signal flow diagnostics.</li>
-              <li><strong>What I Learned &amp; Goal Alignment:</strong> Strengthened my root cause troubleshooting methodology and my ability to document complex technical setups clearly for non technical audiences.</li>
+              <li><strong>Career Alignment:</strong> Sharpens my ability to create clear technical video demonstrations, document complex setups, and troubleshoot real time network performance issues.</li>
             </ul>
           </div>
         </div>
