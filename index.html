@@ -275,18 +275,20 @@
     }
 
     .wordcloud-frame {
-      max-width: 720px;
+      max-width: 780px;
       margin: 0 auto;
-      background-color: var(--bg-card);
-      border: 1px dashed var(--accent);
+      background-color: #0e131f;
+      border: 1px solid var(--accent);
       border-radius: 10px;
-      padding: 1.25rem;
+      padding: 0.75rem;
+      overflow: hidden;
     }
 
     .wordcloud-frame img {
+      width: 100%;
       max-width: 100%;
       height: auto;
-      border-radius: 8px;
+      border-radius: 6px;
       display: block;
       margin: 0 auto;
     }
@@ -431,6 +433,36 @@
       margin: 0;
     }
 
+    /* NCL Metrics Bar */
+    .ncl-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 0.75rem;
+      margin: 1rem 0;
+    }
+
+    .stat-pill {
+      background-color: var(--bg-primary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.75rem;
+      text-align: center;
+    }
+
+    .stat-pill .stat-val {
+      display: block;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .stat-pill .stat-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
     .evidence-slot {
       margin-top: 1rem;
       padding: 0.85rem 1rem;
@@ -441,11 +473,13 @@
       color: var(--text-muted);
     }
 
-    .evidence-slot img {
-      max-width: 100%;
+    .evidence-slot iframe {
+      width: 100%;
+      height: 480px;
+      border: 1px solid var(--border);
       border-radius: 6px;
-      margin-top: 0.5rem;
-      display: block;
+      margin-top: 0.65rem;
+      background-color: #ffffff;
     }
 
     /* Buttons & Links */
@@ -459,6 +493,7 @@
       border-radius: 6px;
       text-decoration: none;
       margin-top: 0.65rem;
+      margin-right: 0.5rem;
       transition: background-color 0.2s ease;
     }
 
@@ -495,6 +530,10 @@
       .project-details {
         grid-template-columns: 1fr;
       }
+
+      .evidence-slot iframe {
+        height: 360px;
+      }
     }
   </style>
 </head>
@@ -527,7 +566,7 @@
       <div class="hero-card">
         <div class="profile-box">
           <div class="profile-img-wrapper">
-            <!-- Replace 'profile.jpg' with your actual professional headshot file in your GitHub repo -->
+            <!-- Upload your professional headshot as profile.jpg in your GitHub repo -->
             <img src="profile.jpg" alt="Professional portrait of Lorenzo Mykel Lee Jr" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
             <div class="profile-placeholder" style="display:none;">
               Upload <strong>profile.jpg</strong> to your repository to display your headshot here.
@@ -563,7 +602,7 @@
             <div class="info-block">
               <h3>Competitions & Challenges</h3>
               <ul>
-                <li><strong>National Cyber League (NCL) / Cyberskyline:</strong> Competitive defensive and offensive security challenges</li>
+                <li><strong>National Cyber League (NCL) Fall 2026 Gymnasium:</strong> Scored 1,215 points (69.9% accuracy) across Password Cracking, Log Analysis, Cryptography, Scanning & Forensics</li>
                 <li><strong>Cyber Command CTF Challenges:</strong> Unix socket exploitation, SMB enumeration, web cookie analysis, hash cracking</li>
                 <li><strong>Capstone Cybersecurity Challenge (ITSY 2472):</strong> End-to-end SOC, Wireshark, Nessus, and hardening labs</li>
               </ul>
@@ -592,21 +631,17 @@
       <!-- 4. Word Cloud Requirement -->
       <div class="wordcloud-card">
         <h3>Cybersecurity Identity & Core Values Word Cloud</h3>
-        <p>Created via WordClouds.com using 30 core terms representing my technical skills, defensive mindset, and professional values.</p>
+        <p>Visual representation of the core technical tools, defensive domains, and personal values guiding my cybersecurity work.</p>
         <div class="wordcloud-frame">
-          <!-- Save your WordClouds.com export as wordcloud.jpg in the same GitHub folder -->
-          <img src="wordcloud.jpg" alt="Cybersecurity Word Cloud featuring 30 meaningful terms" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-          <div style="display:none; color: var(--text-muted); font-size: 0.9rem; padding: 1rem;">
-            Save your WordClouds.com image as <strong>wordcloud.jpg</strong> in your repository root so it renders automatically here.
-          </div>
+          <img src="Gemini_Generated_Image_eu9umzeu9umzeu9u.jpeg" alt="Cybersecurity Word Cloud featuring Splunk, Wireshark, Sysmon, Forensics, Autopsy, Cisco, Security+, Incident Response, and Threat Hunting" />
         </div>
-        <div class="word-tag-preview" aria-label="30 Word Cloud Terms">
-          <span>Cybersecurity</span><span>Integrity</span><span>Resilience</span><span>Defense</span><span>Splunk</span>
-          <span>Sysmon</span><span>Wireshark</span><span>Forensics</span><span>Networking</span><span>Firewalls</span>
-          <span>IPsec</span><span>VPN</span><span>Detection</span><span>Analysis</span><span>Monitoring</span>
-          <span>Hardening</span><span>Vigilance</span><span>Discipline</span><span>Accountability</span><span>Encryption</span>
-          <span>Authentication</span><span>Packets</span><span>Protocols</span><span>Linux</span><span>Windows</span>
-          <span>Security+</span><span>Teamwork</span><span>Problem-Solving</span><span>Ethics</span><span>Protection</span>
+        <div class="word-tag-preview" aria-label="Featured Word Cloud Terms">
+          <span>Cybersecurity</span><span>Splunk</span><span>Wireshark</span><span>Sysmon</span><span>Forensics</span>
+          <span>Autopsy</span><span>Cisco</span><span>Security+</span><span>Incident Response</span><span>Threat Hunting</span>
+          <span>Defense</span><span>VLANs</span><span>Firewalls</span><span>VPN</span><span>Hardening</span>
+          <span>Encryption</span><span>Packet Capture</span><span>Linux</span><span>Integrity</span><span>Resilience</span>
+          <span>Protection</span><span>Analysis</span><span>Investigation</span><span>Documentation</span><span>Teamwork</span>
+          <span>Accountability</span><span>Adaptability</span><span>Curiosity</span><span>Growth</span><span>Houston</span>
         </div>
       </div>
     </section>
@@ -706,6 +741,61 @@
         <p>CyberOps capstone projects, NDG guided labs, XP cyber challenges, and NCL Cyberskyline participation</p>
       </div>
 
+      <!-- NCL Cyberskyline Participation (Featured with Verified Score Card) -->
+      <div class="project-card">
+        <div class="project-top">
+          <h3>National Cyber League (NCL) Fall 2026 Gymnasium – Cyber Skyline</h3>
+          <span class="project-category">NCL Cyberskyline Competition</span>
+        </div>
+        <p>
+          Competed in the National Cyber League (NCL) Fall 2026 Gymnasium on the Cyber Skyline platform, solving practical cybersecurity challenges across password auditing, log analysis, cryptography, network reconnaissance, and digital forensics.
+        </p>
+
+        <div class="ncl-stats">
+          <div class="stat-pill">
+            <span class="stat-val">1,215</span>
+            <span class="stat-label">Points Earned (of 5,470)</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-val">69.9%</span>
+            <span class="stat-label">Overall Accuracy</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-val">77%</span>
+            <span class="stat-label">Password Cracking</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-val">49%</span>
+            <span class="stat-label">Log Analysis</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-val">47%</span>
+            <span class="stat-label">Cryptography</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-val">29% / 26%</span>
+            <span class="stat-label">Scanning & Forensics</span>
+          </div>
+        </div>
+
+        <div class="project-details">
+          <div class="detail-box">
+            <strong>Tools & Platforms Used</strong>
+            <p>Cyber Skyline Range, Hashcat / John the Ripper, Linux CLI log utilities (<code>grep</code>, <code>awk</code>), Wireshark, CyberChef, and Forensics inspection tools</p>
+          </div>
+          <div class="detail-box">
+            <strong>What I Learned</strong>
+            <p>Achieved 77% completion in Password Cracking, 49% in Log Analysis, and 47% in Cryptography while maintaining 69.9% accuracy—reinforcing methodical flag validation, hash identification, and multi-source log correlation under competitive range conditions.</p>
+          </div>
+        </div>
+
+        <div class="evidence-slot">
+          <strong>Official Cyber Skyline Score Card:</strong>
+          <a href="NCL%20Fall%202026%20Gymnasium%20_%20Cyber%20Skyline.pdf" class="btn btn-outline" target="_blank" rel="noopener" style="margin-left: 0.5rem; margin-top: 0;">Open Full PDF Score Card</a>
+          <iframe src="NCL%20Fall%202026%20Gymnasium%20_%20Cyber%20Skyline.pdf" title="NCL Fall 2026 Gymnasium Cyber Skyline Score Card"></iframe>
+        </div>
+      </div>
+
       <!-- CyberOps Project 1 & 2 -->
       <div class="project-card">
         <div class="project-top">
@@ -727,8 +817,6 @@
         </div>
         <div class="evidence-slot">
           <strong>Visual Evidence Artifact:</strong> Splunk search results displaying Sysmon Operational logs and PowerShell command-line telemetry (<code>index=main whoami</code>).
-          <!-- Optional: Save screenshot as assets/splunk-soc.png and uncomment below -->
-          <!-- <img src="assets/splunk-soc.png" alt="Splunk SIEM Sysmon detection screenshot" /> -->
         </div>
       </div>
 
@@ -804,44 +892,23 @@
         </div>
       </div>
 
-      <!-- Digital Forensics & Cryptography Labs -->
+      <!-- XP Cyber Challenges & Digital Forensics -->
       <div class="project-card">
         <div class="project-top">
-          <h3>Digital Forensics Investigations & Cryptography in Practice</h3>
-          <span class="project-category">Course Labs & Case Projects</span>
+          <h3>XP Cyber Challenges & Digital Forensics / Cryptography Case Labs</h3>
+          <span class="project-category">XP Cyber Challenges & Forensics</span>
         </div>
         <p>
-          Conducted end-to-end forensic examinations across disk images (<code>.E01</code>), mobile SD cards, cloud storage exports, and corporate PST email archives (Enron dataset), as well as SHA-256 integrity verification and PKI certificate chain validation.
+          Completed experiential security challenges and forensic examinations across disk images (<code>.E01</code>), mobile SD cards, cloud storage exports, and corporate PST email archives (Enron dataset), as well as SHA-256 integrity verification and PKI certificate chain validation.
         </p>
         <div class="project-details">
           <div class="detail-box">
             <strong>Tools & Platforms Used</strong>
-            <p>Autopsy, FTK Imager, Andriller CE, Aid4Mail Investigator, MFTECmd, TimelineExplorer, SHA-256 Hashing Utilities</p>
+            <p>Autopsy, FTK Imager, Andriller CE, Aid4Mail Investigator, MFTECmd, TimelineExplorer, <code>smbclient</code>, Linux CLI</p>
           </div>
           <div class="detail-box">
             <strong>What I Learned</strong>
-            <p>Recovered renamed evidence files by parsing NTFS <code>$UsnJrnl:$J</code> transaction journals, extracted EXIF camera metadata and carved files from SD card images, audited forensic reports for chain-of-custody accuracy, and verified file integrity using cryptographic hashes.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- XP Cyber Challenges & NCL Cyberskyline -->
-      <div class="project-card">
-        <div class="project-top">
-          <h3>XP Cyber Challenges & National Cyber League (NCL) Cyberskyline Participation</h3>
-          <span class="project-category">XP Cyber Challenges & NCL Cyberskyline</span>
-        </div>
-        <p>
-          Participated in hands-on experiential cyber challenges and NCL Cyberskyline competitive exercises covering log analysis, network traffic forensics, cryptography, enumeration, and web security problem-solving under timed conditions.
-        </p>
-        <div class="project-details">
-          <div class="detail-box">
-            <strong>Tools & Platforms Used</strong>
-            <p>NCL Cyberskyline Platform, Linux CLI, Wireshark, <code>smbclient</code>, Password Hash Analysis Tools, Browser DevTools</p>
-          </div>
-          <div class="detail-box">
-            <strong>What I Learned</strong>
-            <p>Strengthened rapid triage and investigative persistence when faced with unfamiliar flags, applying command-line enumeration, packet filtering, and cryptographic decoding to solve real-world security puzzles independently.</p>
+            <p>Recovered renamed evidence files by parsing NTFS <code>$UsnJrnl:$J</code> transaction journals, extracted EXIF camera metadata and carved files from SD card images, audited forensic reports for chain-of-custody accuracy, and verified file integrity using SHA-256 cryptographic hashes.</p>
           </div>
         </div>
       </div>
@@ -879,7 +946,7 @@
         <div class="card">
           <h3>Areas I Am Continuing to Improve</h3>
           <p>
-            I am actively deepening my proficiency in Linux command-line administration, Python scripting for log automation, and advanced Splunk SPL correlation queries as I prepare to sit for the CompTIA Security+ exam and expand my home lab environment.
+            Based on my NCL Fall 2026 Gymnasium Skills Tracker, I am actively expanding my skills in Web Application Exploitation, Enumeration & Exploitation, and advanced Splunk SPL correlation queries while preparing to sit for the CompTIA Security+ exam.
           </p>
         </div>
       </div>
@@ -889,17 +956,25 @@
     <section id="documents">
       <div class="section-header">
         <h2>Supporting Documents</h2>
-        <p>Downloadable résumé, technical lab reports, and forensic documentation</p>
+        <p>Downloadable résumé, competition scorecard, and technical forensic documentation</p>
       </div>
 
       <div class="card-grid">
+        <div class="card">
+          <h3>NCL Fall 2026 Gymnasium Score Card</h3>
+          <p>
+            Official Cyber Skyline performance report verifying 1,215 points earned with 69.9% accuracy across Password Cracking (77%), Log Analysis (49%), Cryptography (47%), Scanning (29%), and Forensics (26%).
+          </p>
+          <a href="NCL%20Fall%202026%20Gymnasium%20_%20Cyber%20Skyline.pdf" class="btn" target="_blank" rel="noopener">View / Download NCL Score Card (PDF)</a>
+        </div>
+
         <div class="card">
           <h3>Cybersecurity Résumé</h3>
           <p>
             Comprehensive overview of my AAS Cybersecurity coursework, technical lab skills, National Honor Society membership, and healthcare/operations work experience.
           </p>
           <!-- Upload your PDF résumé as docs/Lorenzo_Mykel_Lee_Jr_Resume.pdf in GitHub -->
-          <a href="docs/Lorenzo_Mykel_Lee_Jr_Resume.pdf" class="btn" target="_blank" rel="noopener">View / Download Résumé (PDF)</a>
+          <a href="docs/Lorenzo_Mykel_Lee_Jr_Resume.pdf" class="btn btn-outline" target="_blank" rel="noopener">View / Download Résumé (PDF)</a>
         </div>
 
         <div class="card">
@@ -908,14 +983,6 @@
             Detailed technical audit evaluating NTFS <code>$UsnJrnl:$J</code> timeline reconstruction, MFTECmd/TimelineExplorer methodology, and chain-of-custody verification standards.
           </p>
           <a href="docs/Case_Project_15-2_Peer_Review.pdf" class="btn btn-outline" target="_blank" rel="noopener">View Forensic Audit Report</a>
-        </div>
-
-        <div class="card">
-          <h3>Site-to-Site IPsec VPN & ZPF Lab Documentation</h3>
-          <p>
-            Completed NDG lab deliverables documenting Cisco IOS router configurations, OSPF routing verification, and encrypted tunnel testing (Labs 10.3.12 & 19.5.6).
-          </p>
-          <a href="docs/Network_Security_Lab_Configs.pdf" class="btn btn-outline" target="_blank" rel="noopener">View Network Lab Report</a>
         </div>
       </div>
     </section>
@@ -1008,7 +1075,6 @@
           <p>
             <strong>LinkedIn:</strong>
             <a href="https://www.linkedin.com" target="_blank" rel="noopener" style="color: var(--accent);">linkedin.com/in/lorenzo-mykel-lee-jr</a>
-            <span style="display:block; font-size:0.82rem; color:var(--text-muted);">(Update href with your exact LinkedIn profile URL)</span>
           </p>
         </div>
       </div>
